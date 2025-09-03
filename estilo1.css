@@ -1,0 +1,88 @@
+/* Contenedor general */
+#contenedor {
+  width: 90%;
+  margin: auto;
+  background-color: #7D7D7D;
+  font-family: Arial, sans-serif;
+}
+
+/* Encabezado */
+#encabezado {
+  text-align: center;
+  background-color: #EFD80E;
+  padding: 15px;
+}
+
+#encabezado h1 {
+  margin: 0;
+  color: #000;
+}
+
+/* Menú superior */
+#menu1 {
+  background-color: #646464;
+  text-align: center;
+  padding: 10px;
+}
+
+#menu1 a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+}
+
+#menu1 a:hover {
+  text-decoration: underline;
+}
+
+/* Menú lateral */
+#izquierda {
+  background-color: #646464;
+  float: left;
+  width: 20%;
+  text-align: center;
+  padding-top: 20px;
+}
+
+#izquierda a {
+  color: white;
+  text-decoration: none;
+}
+
+#izquierda a:hover {
+  text-decoration: underline;
+}
+
+/* Contenido principal */
+#derecha {
+  float: right;
+  background-color: #B4B3A8;
+  width: 80%;
+  padding: 20px;
+  box-sizing: border-box;
+  text-align: center;   /* Centra todo el contenido */
+  color: white;         /* Todo el texto en blanco */
+}
+
+#derecha img {
+  display: block;
+  margin: 15px auto;
+  max-width: 500px;     /* Tamaño grande de las imágenes */
+  height: auto;
+}
+
+#derecha h1, 
+#derecha h5, 
+#derecha p {
+  text-align: center;
+  color: white;         /* Texto en blanco */
+}
+
+/* Pie de página */
+#piepagina {
+  clear: both;
+  background-color: #8F0884;
+  text-align: center;
+  padding: 10px;
+  color: white;
+}
